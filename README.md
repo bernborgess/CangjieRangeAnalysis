@@ -257,6 +257,51 @@ the compiler for exact-set capacities $1,2,4,8,16,32,64$, runs
 for each capacity, and writes `results-N.csv` files containing variable counts,
 constraint counts, bitwidth reduction, and analysis time.
 
+### WCET Benchmark with static assertions
+
+```
+Benchmark       | Passed   | Total    | Ratio (%)  | Status  
+----------------------------------------------------------------
+adpcm           | 8        | 8        | 100.0    % | PASS
+bs              | 3        | 5        | 60.0     % | FAIL
+bsort100        | 6        | 6        | 100.0    % | PASS
+cnt             | 7        | 7        | 100.0    % | PASS
+compress        | 8        | 8        | 100.0    % | PASS
+cover           | 7        | 7        | 100.0    % | PASS
+crc             | 8        | 8        | 100.0    % | PASS
+duff            | 2        | 2        | 100.0    % | PASS
+edn             | 6        | 6        | 100.0    % | PASS
+expint          | 6        | 6        | 100.0    % | PASS
+fac             | 4        | 4        | 100.0    % | PASS
+fdct            | 7        | 7        | 100.0    % | PASS
+fft1            | 8        | 8        | 100.0    % | PASS
+fibcall         | 6        | 6        | 100.0    % | PASS
+fir             | 8        | 8        | 100.0    % | PASS
+insertsort      | 6        | 6        | 100.0    % | PASS
+janne_complex   | 5        | 5        | 100.0    % | PASS
+jfdctint        | 0        | 4        | 0.0      % | FAIL
+lcdnum          | 6        | 6        | 100.0    % | PASS
+lms             | 1        | 2        | 50.0     % | FAIL
+ludcmp          | 2        | 3        | 66.7     % | FAIL
+matmult         | 0        | 3        | 0.0      % | FAIL
+minver          | 0        | 2        | 0.0      % | FAIL
+ndes            | 1        | 2        | 50.0     % | FAIL
+ns              | 0        | 4        | 0.0      % | FAIL
+nsichneu        | 1        | 2        | 50.0     % | FAIL
+prime           | 5        | 5        | 100.0    % | PASS
+qsort-exam      | 1        | 2        | 50.0     % | FAIL
+qurt            | 0        | 2        | 0.0      % | FAIL
+recursion       | 5        | 5        | 100.0    % | PASS
+select          | 0        | 2        | 0.0      % | FAIL
+sqrt            | 1        | 2        | 50.0     % | FAIL
+st              | 2        | 2        | 100.0    % | PASS
+statemate       | 2        | 2        | 100.0    % | PASS
+ud              | 0        | 2        | 0.0      % | FAIL
+----------------------------------------------------------------
+OVERALL TOTAL   | 132      | 159      | 83.02    %
+```
+
+
 ## Setup
 
 - Prerequisites
